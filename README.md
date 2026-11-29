@@ -322,6 +322,5 @@ consent and independent oversight.
 
 ## Licence and attribution
 
-Code under the Apache License 2.0 (`LICENSE`). Written by Daniel Dizon with
-AI assistance (Claude); see the commit trailers. Stewarded by Always
-Foundation as an open reference.
+Code under the Apache License 2.0 (`LICENSE`). Written by Daniel Dizon and
+stewarded by Always Foundation as an open reference.
